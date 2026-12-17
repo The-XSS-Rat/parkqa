@@ -1,0 +1,17 @@
+# Run with: python -m parkqa play --script examples/first-sprint.txt
+checkin
+spec
+clarify S1 Quinn
+requests
+capacity
+events
+practice review unit_tests
+test @Quinn ticket age=11 => 30.00 | oldest child pays the child price
+test @Ravi ticket age=12 => 45.00 | youngest adult pays the adult price
+test @Lena ticket age=-1 => INVALID | a negative age is refused
+build
+explore @Ravi ride ride=thunder_loop height_cm=120
+run
+communicate KNOWN_RISKS
+open
+retro THREE_AMIGOS BOUNDARY_CHECKLIST

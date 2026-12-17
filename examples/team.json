@@ -1,0 +1,7 @@
+[
+  {"name": "Ana",   "role": "PO",  "trait": "PEOPLE_PLEASER"},
+  {"name": "Ben",   "role": "SM",  "trait": "STEADY"},
+  {"name": "Chloe", "role": "DEV", "trait": "HERO"},
+  {"name": "Dev",   "role": "DEV", "trait": "STEADY"},
+  {"name": "Eli",   "role": "QA",  "trait": "QUIET"}
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "line": "ticket age=12 day=SAT => 33.00 | oldest child on a weekend",
+    "author": "Quinn"
+  },
+  {
+    "feature": "ride",
+    "inputs": {
+      "ride": "thunder_loop",
+      "height_cm": 119
+    },
+    "expected": "DENIED_HEIGHT",
+    "title": "one centimetre too short",
+    "author": "Ravi"
+  },
+  {
+    "feature": "refund",
+    "inputs": {
+      "price_cents": 4500,
+      "hours_before": 24
+    },
+    "expected": "22.50",
+    "title": "cancel exactly on the partial deadline",
+    "author": "Lena"
+  }
+]

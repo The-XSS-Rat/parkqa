@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parkqa"
+version = "0.1.0"
+description = "A test-design and teamwork trainer for Scrum teams that run a theme park."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+parkqa = "parkqa.cli:main"
+
+[tool.setuptools]
+packages = ["parkqa"]
